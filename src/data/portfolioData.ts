@@ -235,7 +235,7 @@ export const portfolioData: PortfolioData = {
       tools: ["Excel", "Power Query", "Power Pivot", "DAX"],
       // liveDemo: "https://example.com/demo3",
       // github: "https://github.com/example/project3",
-      image: "/public/projects/Dashboard3/Phone_Brand_Dashboard.png",
+      image: "/projects/Dashboard3/Phone_Brand_Dashboard.png",
     },
     {
       title: "Executive Banking Overview",
@@ -244,7 +244,7 @@ export const portfolioData: PortfolioData = {
       tools: ["Excel", "DAX", "Power Query", "Power Pivot"],
       // liveDemo: "https://example.com/demo2",
       // github: "https://github.com/example/project2",
-      image: "/public/projects/Dashboard2/Executive_Banking_Overview.png",
+      image: "/projects/Dashboard2/Executive_Banking_Overview.png",
     },
     {
       title: "Sales Performance Dashboard",
@@ -253,7 +253,7 @@ export const portfolioData: PortfolioData = {
       tools: ["Excel", "DAX", "Power Query", "Power Pivot"],
       // liveDemo: "https://example.com/demo1",
       // github: "https://github.com/example/project1",
-      image: "/public/projects/Dashboard1/Sales_Dashboard.png",
+      image: "/projects/Dashboard1/Sales_Dashboard.png",
     },
 
     // {
@@ -425,7 +425,7 @@ export const portfolioData: PortfolioData = {
   ],
 
   aboutMe: {
-    image: "/public/bio/Bio image.jpg",
+    image: "/bio/Bio_Image.jpg",
     summary:
       "I am an IT Junior Specialist transitioning into Data Analysis, with a strong interest in turning data into meaningful insights that support better decision-making. I have a solid IT background and I am building my skills in tools such as Excel, Power BI, SQL, and data visualization. I enjoy analyzing data, identifying trends, and creating clear reports and dashboards. My goal is to grow as a Data Analyst and help businesses make data-driven decisions efficiently",
     whyWorkWithMe: [
